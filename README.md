@@ -1,6 +1,6 @@
 ## Hi 👋, I'm Ayushi Tiwari  
 
-🎓 Computer Science Engineering Student  
+🎓 Informational Technology Engineering Student  
 💻 Full Stack Web Developer  
 🌱 Currently learning React, Backend & GenAI  
 🚀 Passionate about building real-world projects  
@@ -28,8 +28,8 @@
 ---
 
 ### 📫 Connect with Me
-- GitHub: https://github.com/your-username  
-- LinkedIn: https://linkedin.com/in/your-profile  
+- GitHub: https://github.com/AyushiTiwari99  
+- LinkedIn: https://www.linkedin.com/in/ayushi-tiwari-408a61302/ 
 
 ⭐ *Always eager to learn and grow as a developer*
 
