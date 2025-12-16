@@ -16,12 +16,12 @@
 ---
 
 ### 📌 Projects
-🔹 **DripLura** – Full Stack Web Application  
+🔹 **Triplora** – Full Stack Web Application  
 - Built using MERN stack  
 - Implemented authentication, APIs, and database integration  
 - Focused on clean UI and scalability  
 
-🔹 **Feather App** – React API-Based App  
+🔹 **Weather App** – React API-Based App  
 - Fetches and displays real-time data using APIs  
 - Built with React hooks and reusable components  
 
