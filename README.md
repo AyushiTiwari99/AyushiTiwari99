@@ -1,4 +1,37 @@
-## Hi there 👋
+## Hi 👋, I'm Ayushi Tiwari  
+
+🎓 Computer Science Engineering Student  
+💻 Full Stack Web Developer  
+🌱 Currently learning React, Backend & GenAI  
+🚀 Passionate about building real-world projects  
+
+---
+
+### 🛠️ Tech Stack
+- **Frontend:** HTML, CSS, JavaScript, React, Material UI  
+- **Backend:** Node.js, Express.js  
+- **Database:** MongoDB  
+- **Tools:** Git, GitHub, Postman  
+
+---
+
+### 📌 Projects
+🔹 **DripLura** – Full Stack Web Application  
+- Built using MERN stack  
+- Implemented authentication, APIs, and database integration  
+- Focused on clean UI and scalability  
+
+🔹 **Feather App** – React API-Based App  
+- Fetches and displays real-time data using APIs  
+- Built with React hooks and reusable components  
+
+---
+
+### 📫 Connect with Me
+- GitHub: https://github.com/your-username  
+- LinkedIn: https://linkedin.com/in/your-profile  
+
+⭐ *Always eager to learn and grow as a developer*
 
 <!--
 **AyushiTiwari99/AyushiTiwari99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
