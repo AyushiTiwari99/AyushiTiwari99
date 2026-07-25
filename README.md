@@ -29,7 +29,8 @@
 
 ### 📫 Connect with Me
 - GitHub: https://github.com/AyushiTiwari99  
-- LinkedIn: https://www.linkedin.com/in/ayushi-tiwari-408a61302/ 
+- LinkedIn: https://www.linkedin.com/in/ayushi-tiwari-408a61302/
+- email: tiwariayushi469@gmail.com 
 
 ⭐ *Always eager to learn and grow as a developer*
 
