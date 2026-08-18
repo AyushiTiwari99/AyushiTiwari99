@@ -1,50 +1,56 @@
-## Hi 👋, I'm Ayushi Tiwari  
+# Hi, I'm Ayushi 👋
 
-🎓 Informational Technology Engineering Student  
-💻 Full Stack Web Developer  
-🌱 Currently learning React, Backend & GenAI  
-🚀 Passionate about building real-world projects  
+B.Tech Information Technology student at JSS Academy of Technical Education, Noida — currently exploring **Generative AI** and building full-stack projects while prepping for placements at product-based companies.
 
----
-
-### 🛠️ Tech Stack
-- **Frontend:** HTML, CSS, JavaScript, React, Material UI  
-- **Backend:** Node.js, Express.js  
-- **Database:** MongoDB  
-- **Tools:** Git, GitHub, Postman  
+- 🔭 Currently building and refining full-stack projects — WebRTC video conferencing, property marketplaces, and more
+- 🌱 Currently exploring **Generative AI / LLM integrations**, alongside Next.js, TypeScript, Docker, and CI/CD
+- 💻 Web Developer at the **Microsoft Mobile Innovation Lab** (college technical society)
+- 🏆 Active hackathon participant — top 40/500+ teams at OFF-GRID (CPBYTE, KIET)
+- 📈 600+ DSA problems solved · LeetCode max rating 1589 · CodeChef 2-star
+- 🎯 Goal: landing a high-package placement at a reputable product-based company
 
 ---
 
-### 📌 Projects
-🔹 **Triplora** – Full Stack Web Application  
-- Built using MERN stack  
-- Implemented authentication, APIs, and database integration  
-- Focused on clean UI and scalability  
+## 🛠️ Tech Stack
 
-🔹 **Weather App** – React API-Based App  
-- Fetches and displays real-time data using APIs  
-- Built with React hooks and reusable components  
+**Languages:** Java, Python, JavaScript, SQL
+**Frontend:** React, Next.js *(learning)*
+**Backend:** Node.js, Express, MongoDB, Mongoose
+**Currently Exploring:** Generative AI / LLM APIs, TypeScript, Docker, GitHub Actions (CI/CD)
+**Tools:** Git, GitHub, Postman, MongoDB Atlas
 
 ---
 
-### 📫 Connect with Me
-- GitHub: https://github.com/AyushiTiwari99  
-- LinkedIn: https://www.linkedin.com/in/ayushi-tiwari-408a61302/
-- email: tiwariayushi469@gmail.com 
+## 🚀 Featured Projects
 
-⭐ *Always eager to learn and grow as a developer*
+### [Confero](https://github.com/AyushiTiwarii99/Confero)
+Real-time video conferencing platform built on the MERN stack with WebRTC and Socket.io — live video/audio calls, in-call chat, and multi-participant meeting rooms.
+**Live:** [confero-frontend-nk75.onrender.com](https://confero-frontend-nk75.onrender.com/)
+`React` `Node.js` `Socket.io` `WebRTC` `MongoDB`
 
-<!--
-**AyushiTiwari99/AyushiTiwari99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### [Triplora](https://github.com/AyushiTiwarii99/Triplora)
+Full-stack property marketplace with Razorpay payment integration, role-based access control (RBAC), and Mapbox for location features.
+**Live:** [triplora.onrender.com](https://triplora.onrender.com/)
+`MERN` `Razorpay` `Mapbox` `RBAC`
 
-Here are some ideas to get you started:
+### [Smart Code Review](https://huggingface.co/spaces/ayushiTiwarii/smart-code-review)
+AI-powered code review tool, deployed to Hugging Face Spaces for a hackathon — handled Dockerfile setup and deployment from scratch.
+`Python` `Hugging Face Spaces` `Docker`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### SkillChain
+NFT-based skill certificate verification platform — built at OFF-GRID hackathon (CPBYTE, KIET), placed top 40 out of 500+ teams.
+`NFT` `Web3`
+
+---
+
+## 📊 GitHub Stats
+
+![Ayushi's GitHub stats](https://github-readme-stats.vercel.app/api?username=AyushiTiwarii99&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AyushiTiwarii99&layout=compact&theme=radical)
+
+---
+
+## 📫 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ayushi-tiwari-408a61302)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AyushiTiwarii99)
