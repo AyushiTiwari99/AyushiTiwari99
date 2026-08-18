@@ -1,6 +1,16 @@
-# Hi, I'm Ayushi 👋
+<div align="center">
 
-B.Tech Information Technology student at JSS Academy of Technical Education, Noida — currently exploring **Generative AI** and building full-stack projects while prepping for placements at product-based companies.
+# Hi there, I'm Ayushi 👋
+
+### B.Tech IT Student · Full-Stack Developer · Exploring Generative AI
+
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=8A2BE2&center=true&vCenter=true&width=600&lines=Building+full-stack+products;Exploring+Generative+AI+%2F+LLMs;600%2B+DSA+problems+solved;Aiming+for+a+product-based+company+role)
+
+</div>
+
+---
+
+### 👩‍💻 About Me
 
 - 🔭 Currently building and refining full-stack projects — WebRTC video conferencing, property marketplaces, and more
 - 🌱 Currently exploring **Generative AI / LLM integrations**, alongside Next.js, TypeScript, Docker, and CI/CD
@@ -11,13 +21,22 @@ B.Tech Information Technology student at JSS Academy of Technical Education, Noi
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
-**Languages:** Java, Python, JavaScript, SQL
-**Frontend:** React, Next.js *(learning)*
-**Backend:** Node.js, Express, MongoDB, Mongoose
-**Currently Exploring:** Generative AI / LLM APIs, TypeScript, Docker, GitHub Actions (CI/CD)
-**Tools:** Git, GitHub, Postman, MongoDB Atlas
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
 
 ---
 
@@ -43,14 +62,26 @@ NFT-based skill certificate verification platform — built at OFF-GRID hackatho
 
 ---
 
-## 📊 GitHub Stats
+### 📊 GitHub Stats
 
-![Ayushi's GitHub stats](https://github-readme-stats.vercel.app/api?username=AyushiTiwarii99&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AyushiTiwarii99&layout=compact&theme=radical)
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=AyushiTiwarii99&show_icons=true&theme=radical&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyushiTiwarii99&layout=compact&theme=radical&hide_border=true" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=AyushiTiwarii99&theme=radical&hide_border=true" />
+
+</div>
 
 ---
 
-## 📫 Connect with Me
+### 📫 Connect with Me
+
+<div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ayushi-tiwari-408a61302)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AyushiTiwarii99)
+
+![Profile Views](https://komarev.com/ghpvc/?username=AyushiTiwarii99&color=8A2BE2&style=for-the-badge)
+
+</div>
